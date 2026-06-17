@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+  <circle cx="26" cy="26" r="24" stroke="#e8b84a" stroke-width="1.5"/>
+  <circle cx="26" cy="26" r="18.5" fill="#fbe9e4" opacity="0.55"/>
+  <circle cx="26" cy="26" r="17" stroke="#b65334" stroke-width="0.75" opacity="0.7"/>
+  <path d="M26 34 V22" stroke="#8d4e2f" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M22 34 H30" stroke="#c9a84c" stroke-width="0.75" stroke-linecap="round"/>
+  <path d="M21 34 L20 38 H32 L31 34" stroke="#8d4e2f" stroke-width="0.9" stroke-linejoin="round" fill="#efe0d6" fill-opacity="0.45"/>
+  <path d="M26 22 C24.5 18.5 23.5 15.5 24 12.5 C24.3 10.8 25.2 9.5 26 8.5 C26.8 9.5 27.7 10.8 28 12.5 C28.5 15.5 27.5 18.5 26 22 Z" fill="#ef6c4f" fill-opacity="0.55" stroke="#b65334" stroke-width="0.85" stroke-linejoin="round"/>
+  <path d="M26 20 C25.2 17.5 25 15.2 25.4 13.2 C25.7 11.8 26.2 10.8 26 10 C26.4 11.2 26.8 12.5 27 14 C27.2 15.8 26.8 18 26 20 Z" fill="#ffab91" fill-opacity="0.75" stroke="#d84315" stroke-width="0.65" stroke-linejoin="round"/>
+  <path d="M26 17.5 C25.7 16.2 25.6 15 25.8 14 C25.9 13.2 26.1 12.6 26 12 C26.2 12.8 26.4 13.6 26.4 14.5 C26.4 15.5 26.2 16.6 26 17.5 Z" fill="#fff3e0" fill-opacity="0.9"/>
+  <path d="M26 8.5 V6.5 M23.5 9.5 L22 8 M28.5 9.5 L30 8" stroke="#f4cb72" stroke-width="0.6" stroke-linecap="round"/>
+</svg>

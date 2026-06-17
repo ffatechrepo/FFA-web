@@ -1,0 +1,128 @@
+(function () {
+  "use strict";
+
+  const year = document.getElementById("year");
+  if (year) {
+    year.textContent = String(new Date().getFullYear());
+  }
+
+  const enrollSelect = document.getElementById("enroll-course-select");
+  if (enrollSelect) {
+    const categories =
+      (window.COURSE_CATALOG && window.COURSE_CATALOG.categories) ||
+      (window.FFA_DATABASE && window.FFA_DATABASE.categories) ||
+      [];
+
+    categories.forEach((category) => {
+      const option = document.createElement("option");
+      option.value = category.name;
+      option.textContent = category.name;
+      enrollSelect.appendChild(option);
+    });
+  }
+
+  const navToggle = document.querySelector(".nav-toggle");
+  const navMenu = document.querySelector(".nav-menu");
+
+  if (navToggle && navMenu) {
+    navToggle.addEventListener("click", () => {
+      const open = navToggle.getAttribute("aria-expanded") === "true";
+      navToggle.setAttribute("aria-expanded", String(!open));
+      navMenu.classList.toggle("is-open", !open);
+      navToggle.setAttribute("aria-label", open ? "Open menu" : "Close menu");
+    });
+
+    navMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navToggle.setAttribute("aria-expanded", "false");
+        navMenu.classList.remove("is-open");
+        navToggle.setAttribute("aria-label", "Open menu");
+      });
+    });
+  }
+
+  const carouselImages = Array.from(document.querySelectorAll(".hero-banner"));
+  const carouselDots = Array.from(document.querySelectorAll(".carousel-dot"));
+  let activeSlide = 0;
+  let carouselTimer;
+
+  const showSlide = (index) => {
+    activeSlide = (index + carouselImages.length) % carouselImages.length;
+    carouselImages.forEach((image, imageIndex) => {
+      image.classList.toggle("is-active", imageIndex === activeSlide);
+    });
+    carouselDots.forEach((dot, dotIndex) => {
+      dot.classList.toggle("is-active", dotIndex === activeSlide);
+    });
+  };
+
+  const startCarousel = () => {
+    carouselTimer = window.setInterval(() => {
+      showSlide(activeSlide + 1);
+    }, 4200);
+  };
+
+  if (carouselImages.length > 1) {
+    carouselDots.forEach((dot, dotIndex) => {
+      dot.addEventListener("click", () => {
+        window.clearInterval(carouselTimer);
+        showSlide(dotIndex);
+        startCarousel();
+      });
+    });
+
+    startCarousel();
+  }
+
+  const form = document.querySelector(".contact-form");
+  const formNote = document.querySelector(".form-note");
+  const googleSubmitFrame = document.querySelector(".google-submit-frame");
+  let enquirySubmitted = false;
+
+  if (form && formNote && googleSubmitFrame) {
+    const attachHiddenField = (entryId, value) => {
+      if (!entryId) {
+        return;
+      }
+
+      const fieldName = "entry." + entryId;
+      const existing = form.querySelector('input[name="' + fieldName + '"]');
+
+      if (existing) {
+        existing.value = value;
+        return;
+      }
+
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = fieldName;
+      input.value = value;
+      form.appendChild(input);
+    };
+
+    form.addEventListener("submit", () => {
+      const hidden = window.ENQUIRY_FORM_HIDDEN;
+
+      if (hidden) {
+        attachHiddenField(hidden.enrollmentStatus.entryId, hidden.enrollmentStatus.value);
+        attachHiddenField(hidden.modeOfEnquiry.entryId, hidden.modeOfEnquiry.value);
+      }
+
+      enquirySubmitted = true;
+      formNote.hidden = false;
+      formNote.textContent = "Submitting your enquiry...";
+    });
+
+    googleSubmitFrame.addEventListener("load", () => {
+      if (!enquirySubmitted) {
+        return;
+      }
+
+      form.reset();
+      formNote.hidden = false;
+      formNote.textContent = "Thank you. Your enquiry has been submitted successfully.";
+      enquirySubmitted = false;
+    });
+  }
+
+})();

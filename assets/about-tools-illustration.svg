@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 720" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="inkFade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d3832" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6a645c" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="4" stroke="#8a8078" stroke-width="0.35" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Decorative border frame -->
+  <rect x="18" y="16" width="264" height="688" rx="6" stroke="#8a7a62" stroke-width="0.8" opacity="0.45"/>
+  <g stroke="#b8a88a" stroke-width="0.5" opacity="0.4">
+    <path d="M30 28 H270 M30 692 H270 M30 28 V692 M270 28 V692"/>
+    <path d="M42 40 C52 34 62 40 68 50 C74 60 68 72 56 72 C44 72 36 52 42 40"/>
+    <path d="M258 40 C248 34 238 40 232 50 C226 60 232 72 244 72 C256 72 264 52 258 40"/>
+    <path d="M42 680 C52 686 62 680 68 670 C74 660 68 648 56 648 C44 648 36 668 42 680"/>
+    <path d="M258 680 C248 686 238 680 232 670 C226 660 232 648 244 648 C256 648 264 668 258 680"/>
+  </g>
+
+  <!-- Palette knife hand -->
+  <g transform="translate(0, 36)">
+    <path d="M118 42 C108 28 118 14 136 10 C154 6 170 18 174 36 C178 54 166 70 148 74 C130 78 124 56 118 42 Z" fill="#ebe4d8" stroke="#4a443e" stroke-width="1.1"/>
+    <path d="M136 10 C142 4 152 2 160 8 C168 14 170 26 164 34" fill="#ddd6ca" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M154 8 C160 4 170 6 174 16 C178 26 172 36 162 38" fill="#d4cdc2" stroke="#4a443e" stroke-width="0.8"/>
+    <path d="M170 18 C176 14 184 18 186 28 C188 38 180 44 172 42" fill="#ccc4b8" stroke="#4a443e" stroke-width="0.75"/>
+    <path d="M148 74 L132 108 L118 112 L124 88 Z" fill="#e8e2d8" stroke="#4a443e" stroke-width="0.95"/>
+    <path d="M118 112 L96 118 L88 108 L104 98 Z" fill="url(#hatch)" stroke="#4a443e" stroke-width="1"/>
+    <path d="M88 108 L72 104 L68 96 L82 90 Z" fill="#c8c0b4" stroke="#4a443e" stroke-width="0.9"/>
+    <path d="M68 96 L52 88" stroke="#4a443e" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M52 88 L38 82" stroke="#4a443e" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+    <path d="M100 104 L108 92 L116 96 L110 108 Z" fill="#b8b0a4" stroke="#4a443e" stroke-width="0.7"/>
+    <g stroke="#6a645c" stroke-width="0.45" opacity="0.5">
+      <path d="M124 56 L130 68 M132 48 L140 62 M140 40 L148 58"/>
+    </g>
+  </g>
+
+  <!-- Paintbrush & palette -->
+  <g transform="translate(0, 168)">
+    <ellipse cx="150" cy="118" rx="72" ry="42" fill="#d8c8a8" stroke="#4a443e" stroke-width="1.1"/>
+    <ellipse cx="150" cy="118" rx="58" ry="32" fill="#c8b898" stroke="#4a443e" stroke-width="0.75" opacity="0.7"/>
+    <circle cx="118" cy="104" r="7" fill="#b65334" stroke="#4a443e" stroke-width="0.5"/>
+    <circle cx="138" cy="96" r="6" fill="#d49443" stroke="#4a443e" stroke-width="0.5"/>
+    <circle cx="162" cy="100" r="7" fill="#4d5731" stroke="#4a443e" stroke-width="0.5"/>
+    <circle cx="182" cy="112" r="6" fill="#5d2e17" stroke="#4a443e" stroke-width="0.5"/>
+    <circle cx="128" cy="124" r="5" fill="#8a9a6a" stroke="#4a443e" stroke-width="0.5"/>
+    <circle cx="168" cy="128" r="6" fill="#c45a38" stroke="#4a443e" stroke-width="0.5"/>
+    <path d="M150 76 C150 76 148 52 156 34 C164 16 184 8 198 18 C212 28 208 50 194 62 C180 74 158 72 150 76 Z" fill="#ebe4d8" stroke="#4a443e" stroke-width="1"/>
+    <path d="M156 34 C160 24 170 18 180 22 C190 26 194 38 188 48" fill="#ddd6ca" stroke="#4a443e" stroke-width="0.8"/>
+    <path d="M174 22 C180 16 190 16 196 24 C202 32 198 44 188 48" fill="#d4cdc2" stroke="#4a443e" stroke-width="0.75"/>
+    <path d="M150 76 L142 108 L134 112 L138 84 Z" fill="#e8e2d8" stroke="#4a443e" stroke-width="0.9"/>
+    <path d="M198 18 L224 8 L232 14 L210 28 Z" fill="#8a8078" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M224 8 L248 2" stroke="#4a443e" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M248 2 L262 0" stroke="#6a645c" stroke-width="0.7" stroke-linecap="round" opacity="0.55"/>
+    <path d="M210 28 L218 42 L226 38 L218 24 Z" fill="#a09890" stroke="#4a443e" stroke-width="0.6"/>
+    <g stroke="#6a645c" stroke-width="0.4" opacity="0.45">
+      <path d="M132 108 L142 118 M158 108 L168 120 M178 114 L188 126"/>
+    </g>
+  </g>
+
+  <!-- Compasses hand -->
+  <g transform="translate(0, 340)">
+    <path d="M108 48 C96 34 104 16 124 10 C144 4 164 18 168 38 C172 58 158 78 138 82 C118 86 112 62 108 48 Z" fill="#ebe4d8" stroke="#4a443e" stroke-width="1.1"/>
+    <path d="M124 10 C130 4 142 4 150 12 C158 20 156 34 146 40" fill="#ddd6ca" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M146 14 C152 8 164 10 168 22 C172 34 164 44 152 44" fill="#d4cdc2" stroke="#4a443e" stroke-width="0.8"/>
+    <path d="M162 22 C168 18 178 22 180 32 C182 42 174 48 164 46" fill="#ccc4b8" stroke="#4a443e" stroke-width="0.75"/>
+    <path d="M138 82 L128 108 L118 112 L124 90 Z" fill="#e8e2d8" stroke="#4a443e" stroke-width="0.9"/>
+    <circle cx="186" cy="62" r="3" fill="#4a443e"/>
+    <path d="M186 62 L186 28" stroke="#4a443e" stroke-width="1.15"/>
+    <path d="M186 28 L168 18" stroke="#4a443e" stroke-width="1"/>
+    <path d="M186 28 L204 18" stroke="#4a443e" stroke-width="1"/>
+    <path d="M168 18 L158 8" stroke="#4a443e" stroke-width="0.85" stroke-linecap="round"/>
+    <path d="M204 18 L214 8" stroke="#4a443e" stroke-width="0.85" stroke-linecap="round"/>
+    <path d="M186 62 L186 96" stroke="#4a443e" stroke-width="1.15"/>
+    <path d="M186 96 L172 108" stroke="#4a443e" stroke-width="0.95"/>
+    <path d="M186 96 L200 108" stroke="#4a443e" stroke-width="0.95"/>
+    <path d="M172 108 L164 118" stroke="#4a443e" stroke-width="0.8" stroke-linecap="round"/>
+    <path d="M200 108 L208 118" stroke="#4a443e" stroke-width="0.8" stroke-linecap="round"/>
+    <ellipse cx="186" cy="62" rx="18" ry="8" stroke="#6a645c" stroke-width="0.5" opacity="0.45" transform="rotate(-20 186 62)"/>
+    <g stroke="#8a8078" stroke-width="0.4" opacity="0.4">
+      <path d="M148 52 L156 68 M160 44 L172 64"/>
+    </g>
+  </g>
+
+  <!-- Etching needle hand -->
+  <g transform="translate(0, 500)">
+    <path d="M124 52 C112 36 122 16 144 10 C166 4 188 20 192 42 C196 64 180 86 158 90 C136 94 128 68 124 52 Z" fill="#ebe4d8" stroke="#4a443e" stroke-width="1.1"/>
+    <path d="M144 10 C150 4 162 4 170 12 C178 20 176 36 164 42" fill="#ddd6ca" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M162 14 C168 8 180 12 184 24 C188 36 178 46 166 44" fill="#d4cdc2" stroke="#4a443e" stroke-width="0.8"/>
+    <path d="M178 24 C184 20 194 26 196 36 C198 46 188 52 178 50" fill="#ccc4b8" stroke="#4a443e" stroke-width="0.75"/>
+    <path d="M158 90 L146 118 L134 122 L140 96 Z" fill="#e8e2d8" stroke="#4a443e" stroke-width="0.9"/>
+    <path d="M192 42 L228 28 L236 34 L202 54 Z" fill="#a09890" stroke="#4a443e" stroke-width="0.9"/>
+    <path d="M228 28 L258 18" stroke="#4a443e" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M258 18 L272 12" stroke="#6a645c" stroke-width="0.75" stroke-linecap="round" opacity="0.55"/>
+    <path d="M202 54 L208 72 L216 68 L210 50 Z" fill="#8a8078" stroke="#4a443e" stroke-width="0.65"/>
+    <rect x="88" y="108" width="124" height="72" rx="4" stroke="#8a7a62" stroke-width="0.7" opacity="0.5"/>
+    <g stroke="#6a645c" stroke-width="0.55" opacity="0.55">
+      <path d="M98 124 C112 118 128 122 142 130"/>
+      <path d="M104 142 C118 136 134 140 148 148"/>
+      <path d="M110 160 C124 154 140 158 154 166"/>
+      <path d="M168 124 C182 132 190 148 186 164"/>
+    </g>
+    <g stroke="#4a443e" stroke-width="0.45" opacity="0.4">
+      <path d="M48 132 C62 128 76 134 88 142"/>
+      <path d="M220 148 C234 142 248 148 258 158"/>
+    </g>
+  </g>
+
+  <!-- Ornamental flourishes -->
+  <g stroke="#b8a88a" stroke-width="0.55" fill="none" opacity="0.38">
+    <path d="M52 156 C68 148 84 152 96 164"/>
+    <path d="M204 320 C218 312 232 318 242 332"/>
+    <path d="M58 480 C74 472 90 478 102 492"/>
+    <path d="M198 600 C212 592 226 598 236 612"/>
+    <path d="M150 152 L150 168 M150 308 L150 324 M150 468 L150 484"/>
+  </g>
+</svg>

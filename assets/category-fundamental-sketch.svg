@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" fill="none" aria-hidden="true">
+  <defs>
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.92 0 0 0 0 0.88 0 0 0 0 0.82 0 0 0 0.04 0"/>
+      <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
+    </filter>
+    <linearGradient id="shadeA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8a8078" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4a443e" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="shadeB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6e6860" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#2e2a26" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Paper ground -->
+  <rect x="8" y="8" width="504" height="284" rx="4" fill="#f7f3ec" stroke="#d8d0c4" stroke-width="0.75" filter="url(#paperGrain)"/>
+
+  <!-- Mosaic / construction grid -->
+  <g opacity="0.42" stroke="#b8aea0" stroke-width="0.45">
+    <path d="M8 56 H512 M8 104 H512 M8 152 H512 M8 200 H512 M8 248 H512"/>
+    <path d="M56 8 V292 M104 8 V292 M152 8 V292 M200 8 V292 M248 8 V292 M296 8 V292 M344 8 V292 M392 8 V292 M440 8 V292 M488 8 V292"/>
+  </g>
+
+  <!-- Flower-of-life construction -->
+  <g opacity="0.34" stroke="#9a9088" stroke-width="0.5" fill="none">
+    <circle cx="248" cy="118" r="26"/>
+    <circle cx="222" cy="103" r="26"/>
+    <circle cx="222" cy="133" r="26"/>
+    <circle cx="274" cy="103" r="26"/>
+    <circle cx="274" cy="133" r="26"/>
+    <circle cx="248" cy="88" r="26"/>
+    <circle cx="248" cy="148" r="26"/>
+    <path d="M248 66 V218"/>
+    <path d="M196 118 H300"/>
+    <ellipse cx="248" cy="118" rx="54" ry="20"/>
+  </g>
+
+  <!-- Classical column sketch -->
+  <g stroke="#5c5650" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M228 218 V92" stroke-width="1.15" opacity="0.75"/>
+    <path d="M268 218 V92" stroke-width="1.15" opacity="0.75"/>
+    <path d="M220 92 H276" stroke-width="1.3"/>
+    <path d="M214 82 C220 70 228 64 248 62 C268 64 276 70 282 82" stroke-width="1.1"/>
+    <path d="M218 82 C224 74 234 70 248 68 C262 70 272 74 278 82" stroke-width="0.7" opacity="0.55"/>
+    <path d="M212 92 C218 98 232 102 248 102 C264 102 278 98 284 92" stroke-width="0.85"/>
+    <path d="M222 118 C230 112 238 110 248 110 C258 110 266 112 274 118" stroke-width="0.65" opacity="0.5"/>
+    <path d="M224 148 C232 142 240 140 248 140 C256 140 264 142 272 148" stroke-width="0.65" opacity="0.5"/>
+    <path d="M218 178 C226 172 236 168 248 168 C260 168 270 172 278 178" stroke-width="0.75" opacity="0.55"/>
+    <path d="M214 208 H282" stroke-width="1.2"/>
+    <path d="M208 218 H288" stroke-width="1.35"/>
+    <path d="M204 224 H292" stroke-width="0.8" opacity="0.45"/>
+    <!-- Fluting -->
+    <path d="M234 96 V212 M242 94 V214 M254 94 V214 M262 96 V212" stroke-width="0.45" opacity="0.35"/>
+    <!-- Volute hints -->
+    <path d="M214 82 C206 78 198 82 196 90 C194 98 200 104 208 102" stroke-width="0.75" opacity="0.6"/>
+    <path d="M282 82 C290 78 298 82 300 90 C302 98 296 104 288 102" stroke-width="0.75" opacity="0.6"/>
+  </g>
+
+  <!-- Column shading -->
+  <path d="M228 92 V218 C236 214 242 212 248 212 C254 212 260 214 268 218 V92 C260 98 254 100 248 100 C242 100 236 98 228 92 Z" fill="url(#shadeA)"/>
+  <path d="M248 100 C254 100 260 102 268 106 V198 C260 202 254 204 248 204 C242 204 236 202 228 198 V106 C236 102 242 100 248 100 Z" fill="url(#shadeB)"/>
+
+  <!-- Freehand sketch marks -->
+  <g stroke="#6a645c" stroke-width="0.85" stroke-linecap="round" opacity="0.55">
+    <path d="M118 196 C142 184 168 188 188 204"/>
+    <path d="M96 164 C108 158 122 160 132 170"/>
+    <path d="M340 88 C352 94 358 106 354 120"/>
+    <path d="M372 196 C388 188 402 192 414 206"/>
+    <path d="M88 108 L102 124 M380 148 L394 164"/>
+  </g>
+
+  <!-- Hand — graphite hatching -->
+  <g>
+    <path d="M38 228 C30 206 36 182 56 168 C76 154 100 158 114 176 C128 194 124 220 108 236 C94 250 68 254 50 242 C42 236 38 232 38 228 Z" fill="#e8e2d8" stroke="#6a645c" stroke-width="1.05"/>
+    <path d="M56 168 C60 156 72 148 84 150 C96 152 104 164 100 176" fill="#ddd6ca" stroke="#6a645c" stroke-width="0.85"/>
+    <path d="M78 158 C82 146 94 140 106 144 C116 148 122 160 118 172" fill="#d4cdc2" stroke="#6a645c" stroke-width="0.85"/>
+    <path d="M98 164 C102 154 114 150 124 156 C132 162 134 174 128 184" fill="#ccc4b8" stroke="#6a645c" stroke-width="0.85"/>
+    <path d="M116 178 C120 170 130 168 138 174 C144 180 144 192 136 200" fill="#c4bcb0" stroke="#6a645c" stroke-width="0.85"/>
+    <path d="M46 198 C36 192 32 178 38 166 C44 156 58 158 64 168" fill="#d8d0c4" stroke="#6a645c" stroke-width="0.85"/>
+    <!-- Hatch shading -->
+    <g stroke="#9a9288" stroke-width="0.35" opacity="0.45">
+      <path d="M48 210 L62 224 M56 200 L70 214 M64 192 L78 206 M72 184 L86 198"/>
+      <path d="M82 176 L96 190 M94 168 L108 182 M106 160 L120 174"/>
+    </g>
+    <path d="M44 224 C52 232 64 234 74 228" stroke="#5a544e" stroke-width="0.7" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- Pencil -->
+  <g transform="translate(98 148) rotate(-24)">
+    <rect x="-4" y="-78" width="8" height="86" rx="1" fill="#c8c0b4" stroke="#6a645c" stroke-width="0.65"/>
+    <path d="M-3 -78 L1 -94 L4 -98 L7 -94 L11 -78 Z" fill="#3a3632" stroke="#2a2622" stroke-width="0.5"/>
+    <rect x="-3" y="4" width="6" height="12" rx="0.5" fill="#ece6dc" stroke="#9a9288" stroke-width="0.45"/>
+    <g stroke="#8a8278" stroke-width="0.35" opacity="0.5">
+      <path d="M0 -70 V0 M-2 -58 H2 M-2 -42 H2 M-2 -26 H2"/>
+    </g>
+    <path d="M4 -98 L18 -108" stroke="#4a443e" stroke-width="0.9" stroke-linecap="round"/>
+  </g>
+
+  <!-- Drawn line from pencil tip -->
+  <path d="M118 142 C148 128 178 118 208 112" stroke="#4a443e" stroke-width="0.95" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Light smudge / tonal wash -->
+  <ellipse cx="248" cy="156" rx="72" ry="88" fill="#8a8078" opacity="0.04"/>
+
+  <!-- Accent dots (reference) -->
+  <circle cx="358" cy="48" r="5.5" fill="#2d4328" opacity="0.88"/>
+  <circle cx="392" cy="62" r="4.5" fill="#a68a64" opacity="0.92"/>
+  <circle cx="418" cy="44" r="3.5" fill="#2d4328" opacity="0.72"/>
+  <circle cx="148" cy="72" r="3" fill="#a68a64" opacity="0.8"/>
+</svg>

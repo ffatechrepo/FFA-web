@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="accentGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0d078"/>
+      <stop offset="50%" stop-color="#c9a84c"/>
+      <stop offset="100%" stop-color="#9a7b32"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b7d4a"/>
+      <stop offset="100%" stop-color="#273018"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="38" stroke="url(#accentGold)" stroke-width="1.2"/>
+  <circle cx="60" cy="60" r="30" stroke="#b8943f" stroke-width="0.6" opacity="0.75"/>
+  <circle cx="60" cy="60" r="22" fill="url(#accentGreen)" opacity="0.15"/>
+  <path d="M60 22 L64 38 L80 38 L68 48 L72 64 L60 54 L48 64 L52 48 L40 38 L56 38 Z" stroke="#e8c56a" stroke-width="0.8" fill="rgba(201,168,76,0.12)"/>
+  <path d="M60 34 C72 40 78 52 74 64 C70 76 60 82 48 76" stroke="#4d5731" stroke-width="0.65"/>
+  <path d="M22 60 H98 M60 22 V98" stroke="#c9a84c" stroke-width="0.4" opacity="0.45"/>
+  <path d="M34 34 L86 86 M86 34 L34 86" stroke="#4d5731" stroke-width="0.35" opacity="0.35"/>
+  <circle cx="60" cy="60" r="4" fill="#c9a84c" opacity="0.6"/>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 720" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldInk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9a84c"/>
+      <stop offset="100%" stop-color="#8a7a62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="18" y="16" width="264" height="688" rx="6" stroke="#8a7a62" stroke-width="0.8" opacity="0.45"/>
+  <g stroke="#b8a88a" stroke-width="0.5" opacity="0.38" fill="none">
+    <path d="M30 28 H270 M30 692 H270 M30 28 V692 M270 28 V692"/>
+    <path d="M42 40 C52 34 62 40 68 50 C74 60 68 72 56 72 C44 72 36 52 42 40"/>
+    <path d="M258 40 C248 34 238 40 232 50 C226 60 232 72 244 72 C256 72 264 52 258 40"/>
+  </g>
+
+  <!-- Tree of Life mandala -->
+  <g transform="translate(150, 148)">
+    <circle cx="0" cy="0" r="108" stroke="url(#goldInk)" stroke-width="0.7" opacity="0.55"/>
+    <circle cx="0" cy="0" r="88" stroke="#8a7a62" stroke-width="0.55" opacity="0.45"/>
+    <circle cx="0" cy="0" r="68" stroke="#8a7a62" stroke-width="0.5" opacity="0.4"/>
+    <circle cx="0" cy="0" r="48" stroke="#6a5a42" stroke-width="0.45" opacity="0.38"/>
+    <circle cx="0" cy="0" r="28" stroke="#6a5a42" stroke-width="0.4" opacity="0.35"/>
+    <path d="M0 -108 L0 108 M-108 0 L108 0 M-76 -76 L76 76 M76 -76 L-76 76" stroke="#8a7a62" stroke-width="0.45" opacity="0.4"/>
+    <path d="M0 -88 L26 -44 L76 -44 L38 0 L76 44 L26 44 L0 88 L-26 44 L-76 44 L-38 0 L-76 -44 L-26 -44 Z" stroke="#8a7a62" stroke-width="0.55" opacity="0.5"/>
+    <path d="M0 -68 L20 -34 L54 -34 L28 0 L54 34 L20 34 L0 68 L-20 34 L-54 34 L-28 0 L-54 -34 L-20 -34 Z" stroke="#6a5a42" stroke-width="0.45" opacity="0.42"/>
+    <!-- Tree trunk & branches -->
+    <path d="M0 28 L0 -52" stroke="#4a443e" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M0 -20 L-32 -48 M0 -20 L32 -48 M0 -36 L-24 -58 M0 -36 L24 -58" stroke="#4a443e" stroke-width="0.85" stroke-linecap="round"/>
+    <path d="M0 -52 C-8 -68 -4 -82 0 -92 C4 -82 8 -68 0 -52 Z" fill="#6a645c" stroke="#4a443e" stroke-width="0.7"/>
+    <path d="M0 -92 C-14 -100 -18 -112 -10 -118 C-2 -124 10 -116 0 -92 Z" fill="#8a8078" stroke="#4a443e" stroke-width="0.55"/>
+    <path d="M0 -92 C14 -100 18 -112 10 -118 C2 -124 -10 -116 0 -92 Z" fill="#8a8078" stroke="#4a443e" stroke-width="0.55"/>
+    <path d="M0 28 C-18 42 -28 58 -22 72 C-16 86 0 92 0 92 C0 92 16 86 22 72 C28 58 18 42 0 28 Z" fill="#7a7468" stroke="#4a443e" stroke-width="0.65"/>
+    <g stroke="#4a443e" stroke-width="0.4" opacity="0.45">
+      <circle cx="-48" cy="-12" r="6"/><circle cx="48" cy="-12" r="6"/>
+      <circle cx="-36" cy="24" r="5"/><circle cx="36" cy="24" r="5"/>
+      <circle cx="-20" cy="-58" r="4"/><circle cx="20" cy="-58" r="4"/>
+    </g>
+  </g>
+
+  <!-- INFINITE PATTERNS banner -->
+  <g transform="translate(150, 292)">
+    <path d="M-108 -14 H108" stroke="#8a7a62" stroke-width="0.6" opacity="0.5"/>
+    <path d="M-98 -10 H98" stroke="#b8a88a" stroke-width="0.4" opacity="0.35"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="600" letter-spacing="0.18em" fill="#5c4a3a">INFINITE PATTERNS</text>
+    <path d="M-108 18 H108" stroke="#8a7a62" stroke-width="0.6" opacity="0.5"/>
+  </g>
+
+  <!-- Calligraphy pen hand -->
+  <g transform="translate(48, 360)">
+    <path d="M72 38 C60 24 68 8 88 4 C108 0 128 14 132 34 C136 54 122 72 102 76 C82 80 76 54 72 38 Z" fill="#ebe4d8" stroke="#4a443e" stroke-width="1.05"/>
+    <path d="M88 4 C94 -2 106 -2 114 6 C122 14 120 28 110 34" fill="#ddd6ca" stroke="#4a443e" stroke-width="0.8"/>
+    <path d="M106 8 C112 2 124 6 128 18 C132 30 122 40 110 38" fill="#d4cdc2" stroke="#4a443e" stroke-width="0.75"/>
+    <path d="M102 76 L90 104 L78 108 L84 82 Z" fill="#e8e2d8" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M132 34 L168 18 L176 24 L140 48 Z" fill="#4a443e" stroke="#4a443e" stroke-width="0.8"/>
+    <path d="M168 18 L198 6" stroke="#4a443e" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M140 48 L148 72" stroke="#4a443e" stroke-width="0.9"/>
+    <!-- Calligraphic swashes -->
+    <path d="M148 72 C168 78 188 72 208 58 C228 44 238 28 232 14" stroke="#4a443e" stroke-width="0.85" fill="none" stroke-linecap="round"/>
+    <path d="M148 72 C162 88 178 94 198 88 C218 82 232 68 238 52" stroke="#6a645c" stroke-width="0.55" fill="none" opacity="0.55"/>
+    <path d="M198 88 C210 98 218 112 214 126" stroke="#6a645c" stroke-width="0.5" fill="none" opacity="0.45"/>
+  </g>
+
+  <!-- Etching tool hand -->
+  <g transform="translate(148, 468)">
+    <path d="M68 42 C56 28 64 12 84 8 C104 4 124 18 128 38 C132 58 118 76 98 80 C78 84 72 58 68 42 Z" fill="#ebe4d8" stroke="#4a443e" stroke-width="1.05"/>
+    <path d="M84 8 C90 2 102 2 110 10 C118 18 116 32 106 38" fill="#ddd6ca" stroke="#4a443e" stroke-width="0.8"/>
+    <path d="M102 12 C108 6 120 10 124 22 C128 34 118 44 106 42" fill="#d4cdc2" stroke="#4a443e" stroke-width="0.75"/>
+    <path d="M98 80 L86 108 L74 112 L80 86 Z" fill="#e8e2d8" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M128 38 L162 24 L170 30 L136 54 Z" fill="#8a8078" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M162 24 L188 14" stroke="#4a443e" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M136 54 L142 78" stroke="#4a443e" stroke-width="0.85"/>
+    <path d="M142 78 C158 84 174 80 188 68" stroke="#4a443e" stroke-width="0.7" fill="none"/>
+    <rect x="44" y="96" width="108" height="56" rx="3" stroke="#8a7a62" stroke-width="0.65" opacity="0.45"/>
+    <g stroke="#6a645c" stroke-width="0.5" opacity="0.5">
+      <path d="M54 110 C68 106 82 110 96 118"/>
+      <path d="M60 128 C74 124 88 128 102 136"/>
+      <path d="M118 112 C132 120 140 134 136 148"/>
+    </g>
+  </g>
+
+  <!-- MEETS CREATIVITY banner -->
+  <g transform="translate(150, 628)">
+    <path d="M-108 -14 H108" stroke="#8a7a62" stroke-width="0.6" opacity="0.5"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="600" letter-spacing="0.14em" fill="#5c4a3a">MEETS CREATIVITY</text>
+    <path d="M-108 18 H108" stroke="#8a7a62" stroke-width="0.6" opacity="0.5"/>
+    <g stroke="#b8a88a" stroke-width="0.45" opacity="0.35" fill="none">
+      <path d="M-88 28 C-72 36 -56 32 -44 24"/>
+      <path d="M88 28 C72 36 56 32 44 24"/>
+    </g>
+  </g>
+
+  <!-- Corner scrollwork -->
+  <g stroke="#b8a88a" stroke-width="0.5" fill="none" opacity="0.32">
+    <path d="M56 320 C72 308 88 314 100 328"/>
+    <path d="M244 420 C228 408 212 414 200 428"/>
+    <path d="M72 560 C88 548 104 554 116 568"/>
+    <path d="M228 200 C212 188 196 194 184 208"/>
+  </g>
+</svg>
