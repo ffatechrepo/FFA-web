@@ -41,8 +41,13 @@
     });
   }
 
-  const carouselImages = Array.from(document.querySelectorAll(".hero-banner"));
-  const carouselDots = Array.from(document.querySelectorAll(".carousel-dot"));
+  const homeCarousel = document.querySelector(".hero .hero-carousel");
+  const carouselImages = homeCarousel
+    ? Array.from(homeCarousel.querySelectorAll(".hero-banner"))
+    : [];
+  const carouselDots = homeCarousel
+    ? Array.from(homeCarousel.querySelectorAll(".carousel-dot"))
+    : [];
   let activeSlide = 0;
   let carouselTimer;
 

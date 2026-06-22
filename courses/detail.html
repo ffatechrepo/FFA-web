@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="../assets/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
   <meta name="description" content="Course details at FRACTALs-FOLKs &amp; ARTs." />
   <title>Course Details | FRACTALs-FOLKs &amp; ARTs</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../styles.css?v=20260632" />
 </head>
 <body data-course-page="detail">
   <header class="site-header" id="top">
@@ -84,6 +87,7 @@
     <section class="section course-detail-section">
       <div class="container container-detail-page">
         <nav class="course-breadcrumb course-detail-breadcrumb" id="course-breadcrumb" aria-label="Breadcrumb"></nav>
+        <div class="course-detail-layout" id="course-detail-layout">
         <article class="course-detail-panel" id="course-detail-panel">
           <div class="course-detail-card-body">
             <a class="course-detail-category-link" id="detail-category-link" href="../courses.html">Course Catalogue</a>
@@ -106,6 +110,10 @@
             <a class="course-detail-back" id="detail-back-link" href="../courses.html">Back to courses</a>
           </footer>
         </article>
+        <aside class="course-detail-visual" id="course-detail-visual" hidden>
+          <div class="hero-carousel course-detail-carousel" id="course-detail-carousel" aria-hidden="true"></div>
+        </aside>
+        </div>
       </div>
     </section>
 
@@ -138,13 +146,13 @@
           <a href="tel:+918438804147">+91-8438804147</a>
         </p>
       </div>
-      <p class="footer-copy">&copy; <span id="year"></span> FRACTALs-FOLKs &amp; ARTs. Where Creativity Meets Tradition.</p>
+      <p class="footer-copy">&copy; <span id="year"></span> FRACTALs-FOLKs &amp; ARTs.</p>
     </div>
   </footer>
 
-  <script src="../courses-data.js"></script>
-  <script src="../course-icons.js"></script>
-  <script src="../courses.js"></script>
-  <script src="../main.js"></script>
+  <script src="../courses-data.js?v=20260619"></script>
+  <script src="../course-icons.js?v=20260619"></script>
+  <script src="../courses.js?v=20260634"></script>
+  <script src="../main.js?v=20260619"></script>
 </body>
 </html>
