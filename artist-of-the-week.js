@@ -20,6 +20,14 @@
   var controlsBound = false;
   var imageVersion = String(Date.now());
 
+  function freshDataUrl(path) {
+    if (!path) {
+      return "";
+    }
+    var separator = path.indexOf("?") === -1 ? "?" : "&";
+    return path + separator + "t=" + Date.now();
+  }
+
   function cacheBust(path) {
     if (!path) {
       return "";
@@ -415,6 +423,10 @@
   }
 
   function applyArtistData(data) {
+    if (data && data.updatedAt) {
+      imageVersion = String(data.updatedAt);
+    }
+
     if (subtitle && data && data.pageSubtitle) {
       subtitle.textContent = data.pageSubtitle;
     }
@@ -436,9 +448,9 @@
   }
 
   function loadArtistData() {
-    var url = cacheBust(DATA_PATH);
+    var url = freshDataUrl(DATA_PATH);
 
-    return fetch(url)
+    return fetch(url, { cache: "no-store" })
       .then(function (response) {
         if (!response.ok) {
           throw new Error("Artist of the Week data could not be loaded.");
