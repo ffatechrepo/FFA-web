@@ -36,10 +36,6 @@
         src: "graphite-charcoal-carousel-2.png",
         alt: "Graphite and charcoal drawing of a leopard resting on a branch",
       },
-      {
-        src: "graphite-charcoal-carousel-3.png",
-        alt: "Graphite and charcoal tonal drawing showcase",
-      },
     ],
   };
 
@@ -365,7 +361,7 @@
 
   const getCourseIconMarkup = (courseId) => {
     if (typeof window.getCourseIcon === "function") {
-      return window.getCourseIcon(courseId);
+      return window.getCourseIcon(courseId, "../assets/");
     }
     return "";
   };
@@ -416,7 +412,8 @@
   const initCourseDetailCarousel = (carousel) => {
     const carouselImages = Array.from(carousel.querySelectorAll(".hero-banner"));
     const carouselDots = Array.from(carousel.querySelectorAll(".carousel-dot"));
-    const slideDuration = 700;
+    const displayDuration = 3000;
+    const slideDuration = 850;
 
     if (carouselImages.length < 2) {
       return;
@@ -458,7 +455,7 @@
       window.clearInterval(carouselTimer);
       carouselTimer = window.setInterval(() => {
         showSlide(activeSlide + 1);
-      }, 4200);
+      }, displayDuration);
     };
 
     carouselDots.forEach((dot, dotIndex) => {

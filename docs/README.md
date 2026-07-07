@@ -1,4 +1,12 @@
-# Business documents
+# Documentation
+
+## Website
+
+| File | Description |
+|------|-------------|
+| [`WEBSITE.md`](WEBSITE.md) | **Website guide** — pages, common updates, contact form, publishing |
+
+## Business documents
 
 | File | Description |
 |------|-------------|

@@ -8,6 +8,9 @@
  *   Enrollment Status → "Yet to Confirm"
  *   Mode of Enquiry    → "Website"
  *
+ * Sends an email notification to PIPELINE.NOTIFICATION.recipients
+ * (edit that list in this file to add more addresses).
+ *
  * You can manually change any row later (Enrolled, Inperson, etc.)
  * without errors — do NOT use ARRAYFORMULA for these columns.
  *
@@ -15,7 +18,8 @@
  * 1. Open FFA-Database → Extensions → Apps Script → paste this file → Save.
  * 2. Run removeEnquiryFormulas() to clear broken ARRAYFORMULA cells.
  * 3. Run setupEnquiryPipeline() → Review permissions → Allow.
- * 4. Submit a test enquiry on the website.
+ * 4. Run testEnquiryNotification() and check your inbox.
+ * 5. Submit a test enquiry on the website.
  *
  * OPTIONAL: run backfillEnquiryDetails() once for older empty rows.
  */
@@ -26,7 +30,12 @@ var PIPELINE = {
   MODE_OF_ENQUIRY_VALUE: 'Website',
   ENROLLMENT_STATUS_HEADER: 'Enrollment Status',
   MODE_OF_ENQUIRY_HEADER: 'Mode of Enquiry',
-  TIMESTAMP_HEADERS: ['Timestamp', 'Date', 'Submitted', 'Submitted At']
+  TIMESTAMP_HEADERS: ['Timestamp', 'Date', 'Submitted', 'Submitted At'],
+  NOTIFICATION: {
+    enabled: true,
+    recipients: ['fractalsfolksarts@gmail.com'],
+    subjectPrefix: '[FFA Enquiry] '
+  }
 };
 
 /**
@@ -74,6 +83,7 @@ function onFormSubmit(e) {
   }
 
   fillDefaultColumnsOnRow_(e.range.getSheet(), e.range.getRow());
+  sendEnquiryNotification_(e);
 }
 
 function backfillEnquiryDetails() {
@@ -191,4 +201,88 @@ function installFormSubmitTrigger_() {
     .forSpreadsheet(SpreadsheetApp.getActive())
     .onFormSubmit()
     .create();
+}
+
+/**
+ * Sends an email when a new enquiry arrives from the website form.
+ * Run testEnquiryNotification() once in Apps Script to verify delivery.
+ */
+function sendEnquiryNotification_(e) {
+  var notification = PIPELINE.NOTIFICATION;
+
+  if (!notification || !notification.enabled) {
+    return;
+  }
+
+  var recipients = notification.recipients || [];
+  if (!recipients.length) {
+    return;
+  }
+
+  var namedValues = e.namedValues || {};
+  var lines = [];
+  var keys = Object.keys(namedValues).sort();
+
+  for (var i = 0; i < keys.length; i++) {
+    var key = keys[i];
+    var values = namedValues[key];
+
+    if (!values || !values.length) {
+      continue;
+    }
+
+    lines.push(key + ': ' + values.join(', '));
+  }
+
+  var subject = (notification.subjectPrefix || '[FFA Enquiry] ') + 'New website enquiry';
+  var sheetUrl = SpreadsheetApp.getActiveSpreadsheet().getUrl();
+  var body =
+    'A new enquiry was submitted on the FFA website.\n\n' +
+    lines.join('\n') +
+    '\n\n---\nOpen FFA-Database: ' +
+    sheetUrl;
+
+  try {
+    MailApp.sendEmail({
+      to: recipients.join(','),
+      subject: subject,
+      body: body
+    });
+    return true;
+  } catch (err) {
+    Logger.log('Enquiry notification failed: ' + err);
+    return false;
+  }
+}
+
+/**
+ * Run once when MailApp says permission is missing.
+ * Google will ask you to Review permissions → Allow.
+ */
+function authorizeMailAccess() {
+  Logger.log('Mail permission OK. Daily send quota remaining: ' + MailApp.getRemainingDailyQuota());
+}
+
+/**
+ * Manual test: sends a sample notification email without submitting the form.
+ */
+function testEnquiryNotification() {
+  var sent = sendEnquiryNotification_({
+    namedValues: {
+      Timestamp: [new Date().toString()],
+      Name: ['Test User'],
+      Phone: ['+91-9000000000'],
+      Email: ['test@example.com'],
+      'Interested course catalogue': ['Western Art'],
+      Message: ['This is a test enquiry notification from Apps Script.'],
+      'Enrollment Status': [PIPELINE.ENROLLMENT_STATUS_VALUE],
+      'Mode of Enquiry': [PIPELINE.MODE_OF_ENQUIRY_VALUE]
+    }
+  });
+
+  if (sent) {
+    Logger.log('Test notification sent to: ' + PIPELINE.NOTIFICATION.recipients.join(', '));
+  } else {
+    Logger.log('Test notification was NOT sent. Run authorizeMailAccess() and allow email permission.');
+  }
 }

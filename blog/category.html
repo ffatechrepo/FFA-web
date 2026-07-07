@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="refresh" content="0; url=pillar.html" />
+  <title>Redirecting…</title>
+  <script src="../blog-data.js"></script>
+  <script>
+    (function () {
+      var id = new URLSearchParams(window.location.search).get("id");
+      var pillar = (window.BLOG_SITE && window.BLOG_SITE.pillars || []).find(function (entry) {
+        return entry.id === id;
+      });
+      window.location.replace(pillar ? "pillar.html?slug=" + pillar.slug : "../blog.html");
+    })();
+  </script>
+</head>
+<body>
+  <p><a href="../blog.html">Back to blog</a></p>
+</body>
+</html>

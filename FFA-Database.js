@@ -96,6 +96,15 @@ window.COURSE_CATALOG = {
         "Refine portfolio-quality work through advanced composition, dramatic contrast, and refined finishing. Ideal for artists who want exhibition-ready graphite and charcoal pieces.",
     },
     {
+      id: "colour-pencil-art",
+      categoryId: "western-art",
+      name: "Colour Pencil Art",
+      ageGroup: "11+ yrs",
+      duration: "8 Months",
+      description:
+        "Explore the precision and vibrancy of coloured pencil as a fine art medium. Learn layering, blending, and colour theory while building polished studies and finished works with depth and luminosity.",
+    },
+    {
       id: "free-hand-drawing",
       categoryId: "western-art",
       name: "Free Hand Drawing Studies",

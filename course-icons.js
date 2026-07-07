@@ -5,6 +5,41 @@
   const S = 'stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"';
   const F = (d, o) => `<path d="${d}" fill="currentColor" opacity="${o || 0.2}" />`;
 
+  window.COURSE_ICON_IMAGES = {
+    "junior-fine-art-level-1": "course-icon-junior-fine-art-level-1.png",
+    "junior-fine-art-level-2": "course-icon-junior-fine-art-level-2.png",
+    "junior-fine-art-level-3": "course-icon-junior-fine-art-level-3.png",
+    "poster-gouache-techniques": "course-icon-poster-gouache-techniques.png",
+    "graphite-charcoal-basics": "course-icon-graphite-charcoal-basics.png",
+    "graphite-charcoal-intermediate": "course-icon-graphite-charcoal-intermediate.png",
+    "graphite-charcoal-advanced": "course-icon-graphite-charcoal-advanced.png",
+    "colour-pencil-art": "course-icon-colour-pencil-art.png",
+    "free-hand-drawing": "course-icon-free-hand-drawing.png",
+    "pastel-basics": "course-icon-pastel-basics.png",
+    "pastel-intermediate": "course-icon-pastel-intermediate.png",
+    "pastel-advanced": "course-icon-pastel-advanced.png",
+    "acrylic-basics": "course-icon-acrylic-basics.png",
+    "acrylic-intermediate": "course-icon-acrylic-intermediate.png",
+    "acrylic-advanced": "course-icon-acrylic-advanced.png",
+    "oil-basics": "course-icon-oil-basics.png",
+    "oil-intermediate": "course-icon-oil-intermediate.png",
+    "oil-advanced": "course-icon-oil-advanced.png",
+    "watercolour-basics": "course-icon-watercolour-basics.png",
+    "watercolour-intermediate": "course-icon-watercolour-intermediate.png",
+    "watercolour-advanced": "course-icon-watercolour-advanced.png",
+    "folk-madhubani": "madhubani-carousel-1.png",
+    "folk-pattachitra": "pattachitra-carousel-1.png",
+    "folk-gond": "gond-carousel-1.png",
+    "folk-mural": "mural-carousel-1.png",
+    "folk-kalamkari": "kalamkari-carousel-1.png",
+    "folk-lippan": "lippan-carousel-1.png",
+    "folk-cheriyal": "cheriyal-carousel-1.png",
+    "tanjore-painting": "course-icon-tanjore-painting.png",
+  };
+
+  const courseIconImage = (file, assetPrefix) =>
+    `<img src="${assetPrefix}${file}" alt="" width="42" height="42" class="course-icon-img" loading="lazy" />`;
+
   window.COURSE_ICONS = {
     /* Fundamental Fine Art */
     "junior-fine-art-level-1": `<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -72,6 +107,14 @@
       <path d="M14 20 C15 21 17 21 18 20" ${S}/>
       ${F("M9 10 C11 8 21 8 23 10 V26 H9 Z", 0.32)}
       <path d="M9 10 C11 8 21 8 23 10 V26 H9 Z" ${S}/>
+    </svg>`,
+
+    "colour-pencil-art": `<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="7" y="10" width="3.5" height="13" rx="1.5" transform="rotate(-12 8.75 16.5)" ${S}/>
+      <rect x="12" y="8" width="3.5" height="15" rx="1.5" ${S}/>
+      <rect x="17" y="9" width="3.5" height="14" rx="1.5" transform="rotate(10 18.75 16)" ${S}/>
+      <rect x="22" y="11" width="3.5" height="12" rx="1.5" transform="rotate(18 23.75 17)" ${S}/>
+      <path d="M8 24 C12 22 20 22 24 24" ${S}/>
     </svg>`,
 
     "free-hand-drawing": `<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -283,7 +326,11 @@
     </svg>`,
   };
 
-  window.getCourseIcon = function (courseId) {
+  window.getCourseIcon = function (courseId, assetPrefix) {
+    const imageFile = window.COURSE_ICON_IMAGES[courseId];
+    if (imageFile) {
+      return courseIconImage(imageFile, assetPrefix || "../assets/");
+    }
     return window.COURSE_ICONS[courseId] || window.COURSE_ICONS.default;
   };
 })();
