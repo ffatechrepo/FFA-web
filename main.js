@@ -129,5 +129,130 @@
       enquirySubmitted = false;
     });
   }
+    /* ===========================
+     Events Filter
+  =========================== */
+
+ /*  const filterButtons = document.querySelectorAll(".filter-btn");
+const eventCards = document.querySelectorAll(".event-card");
+
+if (filterButtons.length && eventCards.length) {
+
+  // Apply the active filter on page load
+  const activeButton = document.querySelector(".filter-btn.active");
+
+  if (activeButton) {
+    const defaultFilter = activeButton.dataset.filter;
+
+    eventCards.forEach((card) => {
+      if (card.dataset.category === defaultFilter) {
+        card.classList.remove("is-hidden");
+      } else {
+        card.classList.add("is-hidden");
+      }
+    });
+  }
+
+  filterButtons.forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      const filter = button.dataset.filter;
+
+      filterButtons.forEach((btn) => {
+        btn.classList.remove("active");
+      });
+
+      button.classList.add("active");
+
+      eventCards.forEach((card) => {
+
+        if (card.dataset.category === filter) {
+          card.classList.remove("is-hidden");
+        } else {
+          card.classList.add("is-hidden");
+        }
+
+      });
+
+    });
+
+  });
+
+} */
+/* ===========================
+   Events Filter
+=========================== */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const eventCards = document.querySelectorAll(".event-card");
+
+if (filterButtons.length && eventCards.length) {
+
+  // Apply default active filter on page load
+  const defaultButton = document.querySelector(".filter-btn.active");
+
+  if (defaultButton) {
+    const defaultFilter = defaultButton.dataset.filter;
+
+    eventCards.forEach((card) => {
+      if (card.dataset.category === defaultFilter) {
+        card.classList.remove("is-hidden");
+      } else {
+        card.classList.add("is-hidden");
+      }
+    });
+  }
+
+  filterButtons.forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+      const filter = button.dataset.filter;
+
+      // Active Button
+      filterButtons.forEach((btn) => btn.classList.remove("active"));
+      button.classList.add("active");
+
+      // Fade Out
+      eventCards.forEach((card) => {
+        card.style.opacity = "0";
+        card.style.transform = "translateY(20px)";
+      });
+
+      setTimeout(() => {
+
+        // Show/Hide Cards
+        eventCards.forEach((card) => {
+
+          if (card.dataset.category === filter) {
+            card.classList.remove("is-hidden");
+          } else {
+            card.classList.add("is-hidden");
+          }
+
+        });
+
+        // Fade In
+        requestAnimationFrame(() => {
+
+          eventCards.forEach((card) => {
+
+            if (!card.classList.contains("is-hidden")) {
+              card.style.opacity = "1";
+              card.style.transform = "translateY(0)";
+            }
+
+          });
+
+        });
+
+      }, 250);
+
+    });
+
+  });
+
+}
 
 })();

@@ -1,62 +1,63 @@
 {
-  "updatedAt": "2026-06-22",
+  "updatedAt": "2026-07-18",
   "pageSubtitle": "Celebrating creativity, dedication, and artistic growth.",
   "artists": [
     {
-      "name": "Shashwath",
-      "discipline": "Acrylic Painting",
+      "name": "Magizh N",
+      "discipline": "Junior Fine Art - Level 1",
       "weekLabel": "Week 01 · 2026",
       "image": "assets/artist-of-the-week-1.jpg",
-      "featuredImageAlt": "Featured artwork by Shashwath — Artist of the Week",
-      "quote": "Shashwath brings quiet focus to every session. His line work has grown remarkably — patient observation, gentle shading, and a willingness to refine each piece until it feels truly his own.",
+      "featuredImageAlt": "Featured artwork by Magizh Natarajan. — Artist of the Week",
+      "quote": "She approaches each session with curiosity and patience. Every stroke shows her willingness to learn, experiment, and develop her own artistic style.",
       "educator": {
         "name": "S. Suganya Dhayal",
         "title": "Art Educator"
       }
     },
     {
-      "name": "Shashwath",
-      "discipline": "Fundamental Fine Art — Free Hand Drawing",
-      "weekLabel": "Week 02 · 2026",
+      "name": "Thanshika",
+      "discipline": "Poster & Gouache Colour Techniques",
+      "weekLabel": "Week 01 · 2026",
       "image": "assets/artist-of-the-week-2.jpg",
-      "featuredImageAlt": "Featured artwork by Shashwath. — Artist of the Week",
-      "quote": "Shashwath brings quiet focus to every session. Her line work has grown remarkably — patient observation, gentle shading, and a willingness to refine each sketch until it feels truly her own.",
+      "featuredImageAlt": "Featured artwork by Thanshika — Artist of the Week",
+      "quote": "She brings quiet dedication to every class. Her growing confidence, thoughtful observations, and careful attention to detail are reflected in every artwork she creates.",
       "educator": {
         "name": "S. Suganya Dhayal",
         "title": "Art Educator"
       }
     },
+    
     {
-      "name": "Shashwath",
-      "discipline": "Graphite & Charcoal",
-      "weekLabel": "Week 03 · 2026",
+      "name": "Kavini",
+      "discipline": "Junior Fine Art - Level 3",
+      "weekLabel": "Week 01 · 2026",
       "image": "assets/artist-of-the-week-3.jpg",
-      "featuredImageAlt": "Featured artwork by Shashwath — Artist of the Week",
-      "quote": "Shashwath approaches every tonal study with patience. Her charcoal work shows growing confidence in contrast, texture, and expressive mark-making.",
+      "featuredImageAlt": "Featured artwork by Kavini — Artist of the Week",
+      "quote": "She continues to inspire with her dedication and creativity. Her artistic journey is marked by perseverance, thoughtful refinement, and the confidence to make each artwork uniquely her own.",
       "educator": {
         "name": "S. Suganya Dhayal",
         "title": "Art Educator"
       }
     },
     {
-      "name": "Shashwath",
-      "discipline": "Oil Painting",
-      "weekLabel": "Week 04 · 2026",
+      "name": "Smiti",
+      "discipline": "Junior Fine Art - Level 1",
+      "weekLabel": "Week 01 · 2026",
       "image": "assets/artist-of-the-week-4.jpg",
-      "featuredImageAlt": "Featured artwork by Shashwath — Artist of the Week",
-      "quote": "Shashwath explores colour and brushwork with enthusiasm. Each oil study reveals stronger composition and a more assured personal style.",
+      "featuredImageAlt": "Featured artwork by Smiti — Artist of the Week",
+      "quote": "She brings warmth and dedication to every creative session. With each artwork, she continues to strengthen her skills, express her unique perspective, and embrace the joy of learning through art.",
       "educator": {
         "name": "S. Suganya Dhayal",
         "title": "Art Educator"
       }
     },
     {
-      "name": "Shashwath",
-      "discipline": "Junior Fine Art",
-      "weekLabel": "Week 05 · 2026",
+      "name": "Akira",
+      "discipline": "Junior Fine Art - Level 1",
+      "weekLabel": "Week 01 · 2026",
       "image": "assets/artist-of-the-week-5.jpg",
-      "featuredImageAlt": "Featured artwork by Shashwath — Artist of the Week",
-      "quote": "Shashwath paints with joyful curiosity. Her work sparkles with imagination, bold colour, and the fearless spirit of a young artist discovering her voice.",
+      "featuredImageAlt": "Featured artwork by Akira — Artist of the Week",
+      "quote": "She continues to build her artistic confidence one artwork at a time. Every piece showcases her growing skills, careful techniques, and unique perspective.",
       "educator": {
         "name": "S. Suganya Dhayal",
         "title": "Art Educator"

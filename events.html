@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -87,105 +88,313 @@
           <h2>Our Artist showcases &amp; creative moments</h2>
           <p class="section-desc">A glimpse into our workshops, exhibitions, artist celebrations, and art learning community.</p>
         </div>
+        <div class="events-filter" role="tablist" aria-label="Filter Events">
+          <button
+            class="filter-btn active"
+            data-filter="exhibition"
+            type="button">
+            Exhibition Events
+          </button>
+        
+          <button
+            class="filter-btn"
+            data-filter="training"
+            type="button">
+            Training Events
+          </button>
+        
+          <button
+            class="filter-btn"
+            data-filter="workshops"
+            type="button">
+            Workshops
+          </button>
+        </div>
         <div class="events-grid">
-          <article class="event-card event-card-wide">
-            <img src="assets/event-sai-charan-masterpiece.png" alt="Student Sai Charan with educator Suganya Dhayal beside a live-sized acrylic painting of Tanjavur Periya Kovil Gopuram" loading="lazy" />
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/feathers 1.png" alt="Feathers Art Exhibition" loading="lazy" />
             <div class="event-caption">
-              <h3>Student highlight — Sai Charan</h3>
-              <p>After four months of focused work, Sai Charan completed his dream masterpiece — a 3×4 ft acrylic painting of the Tanjavur Periya Kovil Gopuram.</p>
+              <h3>
+                Feathers Art Exhibition
+                <span class="event-location">
+                    📍 Kalpadruma Art Gallery, Chennai
+                </span>
+            </h3>
+              
+              <p>A vibrant display of original artworks celebrating creativity, imagination, and artistic excellence.</p>
             </div>
           </article>
-          <article class="event-card event-card-wide">
-            <img src="assets/event-certificate-presentation.png" alt="Certificate presentation ceremony with student and mentors at FRACTALs-FOLKs and ARTs" loading="lazy" />
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/feathers 2.png" alt="Feathers Art Exhibition" loading="lazy" />
             <div class="event-caption">
-              <h3>Certificate presentation</h3>
-              <p>A proud moment of recognition as a student receives their certificate, celebrated with mentors at the atelier.</p>
+              <h3>Feathers Art Exhibition<small class="event-location">📍 Kalpadruma Art Gallery, Chennai</small></h3>
+              <p><b>Mr. Ambalavanan, IA&AS</b> (Retired), appreciated the exceptional artworks and encouraged our artists with his inspiring presence.</p>
             </div>
           </article>
-          <article class="event-card event-card-wide">
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/feathers 3.png" alt="Feathers Art Exhibition" loading="lazy" />
+            <div class="event-caption">
+              <h3>Feathers Art Exhibition<small class="event-location">📍 Kalpadruma Art Gallery, Chennai</small></h3>
+              <p>Chief Guest <b>Mr. Rama Suresh M</b>, Eminent Artist, ArtExpressions Fine Art Studio, explored the exhibition and appreciated the artists' creative excellence.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/feathers 4.png" alt="Feathers Art Exhibition" loading="lazy" />
+            <div class="event-caption">
+              <h3>Feathers Art Exhibition<small class="event-location">📍 Kalpadruma Art Gallery, Chennai</small></h3>
+              <p>Featuring the inspiring presence of artists Mr.Sathish, Mrs.Subadevi, Mrs.Suganya Dhayal, Mrs.Priya Elayaraja, Mr.Babu Vasudevan, and Ms.Sushmitha, celebrating creativity through art.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/feathers 5.png" alt="Feathers Art Exhibition" loading="lazy" />
+            <div class="event-caption">
+              <h3>Feathers Art Exhibition<small class="event-location">📍 Kalpadruma Art Gallery, Chennai</small></h3>
+              <p>Distinguished guests appreciated the exhibition, encouraging artists through their inspiring presence.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/event-gallery-1.png" alt="Mazda Art Exhibition" loading="lazy" />
+            <div class="event-caption">
+              <h3>Mazda Art Exhibition<small class="event-location">📍 Kaveri Hills, Hyderabad</small></h3>
+              <p>Artists and guests gather around showcased works in a bright gallery space.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/event-gallery-2.png" alt="Mazda Art Exhibition" loading="lazy" />
+            <div class="event-caption">
+              <h3>Mazda Art Exhibition<small class="event-location">📍 Kaveri Hills, Hyderabad</small></h3>
+              <p>Visitors explore paintings on easels during a live exhibition event.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/event-3.png" alt="Mazda Art Exhibition" />
+            <div class="event-caption">
+              <h3>Mazda Art Exhibition<small class="event-location">📍 Kaveri Hills, Hyderabad</small></h3>
+              <p>Exploring techniques, stories, and visual language in a gallery setting.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/event-2.png" alt="Mazda Art Exhibition" />
+            <div class="event-caption">
+              <h3>Mazda Art Exhibition<small class="event-location">📍 Kaveri Hills, Hyderabad</small></h3>
+              <p>Sharing creative journeys and exhibition experiences with visitors.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/shades 1.png" alt="Shades is Soul Art Exhibition" />
+            <div class="event-caption">
+              <h3>Shades is Soul Art Exhibition<small class="event-location">📍 Lalitkala Academy, Chennai</small></h3>
+              <p>Chief Guest <b>Mrs. Gayathri</b>, Actress, presented certificates and recognised the remarkable artistic achievements of our talented participants.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/shades 2.png" alt="Shades is Soul Art Exhibition" />
+            <div class="event-caption">
+              <h3>Shades is Soul Art Exhibition<small class="event-location">📍 Lalitkala Academy, Chennai</small></h3>
+              <p>An inspiring interaction with <b>Mrs. Gayathri</b>, Actress, celebrating creativity, artistic expression, and emerging talent.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="exhibition">
+            <img src="assets/shades 3.png" alt="Shades is Soul Art Exhibition" />
+            <div class="event-caption">
+              <h3>Shades is Soul Art Exhibition<small class="event-location">📍 Lalitkala Academy, Chennai</small></h3>
+              <p>An inspiring exchange of ideas through art and creative appreciation.</p>
+            </div>
+          </article>
+
+<!-- Indepence Day Event -->
+
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/Ind-1.png" alt="Indepence Day Event" loading="lazy" />
+            <div class="event-caption">
+              <h3>Indepence Day Celebration</h3>
+              <p>An Independence Day celebration dedicated to creativity, nature, and the importance of saving trees.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-2.png" alt="Indepence Day Event" loading="lazy" />
+            <div class="event-caption">
+              <h3>Indepence Day Celebration</h3>
+              <p>Marking Independence Day with art, awareness, and a shared commitment to a greener Earth.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-3.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>A creative puzzle art activity inspired by the beauty of nature.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-12.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>An engaging art experience encouraging children to explore nature through creativity.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-4.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>A creative journey where nature and imagination came together through art.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-5.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>Encouraging young minds to discover creativity through nature-inspired puzzle art.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-6.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>An engaging art experience encouraging children to explore nature through creativity.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-11.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>A colourful celebration of nature through the creativity of young artists.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-7.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>Young Artists transformed pieces of a puzzle into beautiful artworks inspired by nature.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-8.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>A fun artistic activity where children brought leaves, birds, and flowers to life through art.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-9.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>Young artists expressed their love for nature through imaginative puzzle artworks.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/ind-10.png" alt="Puzzle Art Work" loading="lazy" />
+            <div class="event-caption">
+              <h3>Puzzle Art Work</h3>
+              <p>A playful art activity inspiring children to create and connect with the beauty of nature.</p>
+            </div>
+          </article>
+
+<!-- Young Artists Achievement -->
+        
+            <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/Artist_achievement1.png" alt="Young Artist Achievements" loading="lazy" />
+            <div class="event-caption">
+              <h3>Young Artist Achievements</h3>
+              <p>Recognizing our artists for their participation, creativity, and achievements in the world of art.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/Artist_achievement2.png" alt="Young Artist Achievements" loading="lazy" />
+            <div class="event-caption">
+              <h3>Young Artist Achievements</h3>
+              <p>Celebrating the creativity, dedication, and artistic talent of our young artists.</p>
+            </div>
+          </article>
+
+<!-- Whiteboard Activity -->
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/whiteboard 1.png" alt="Whiteboard Activity" loading="lazy" />
+            <div class="event-caption">
+              <h3>Whiteboard Activity</h3>
+              <p>Learning through creativity as young artists transformed ideas into beautiful sketches.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/whiteboard 2.png" alt="Whiteboard Activity" loading="lazy" />
+            <div class="event-caption">
+              <h3>Whiteboard Activity</h3>
+              <p>An inspiring session where every sketch reflected creativity and imagination.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/whiteboard 3.png" alt="Whiteboard Activity" loading="lazy" />
+            <div class="event-caption">
+              <h3>Whiteboard Activity</h3>
+              <p>An interactive classroom session encouraged teamwork, observation, and creative thinking.</p>
+            </div>
+          </article>
+          <article class="event-card event-card-wide" data-category="training">
+            <img src="assets/whiteboard 4.png" alt="Whiteboard Activity" loading="lazy" />
+            <div class="event-caption">
+              <h3>Whiteboard Activity</h3>
+              <p>A fun learning activity where young artists transformed ideas into creative sketches together.</p>
+            </div>
+          </article>
+          
+<!-- Children's Day Event -->
+          <article class="event-card event-card-wide" data-category="training">
             <img src="assets/childrens-day-event-1.png" alt="Children celebrating Children's Day together outdoors at night" loading="lazy" />
             <div class="event-caption">
               <h3>Children's Day Event</h3>
               <p>Young artists gather for a joyful Children's Day celebration with treats and togetherness.</p>
             </div>
           </article>
-          <article class="event-card">
+          <article class="event-card" data-category="training">
             <img src="assets/childrens-day-event-2.png" alt="Two girls painting at a wooden table during Children's Day" loading="lazy" />
             <div class="event-caption">
               <h3>Children's Day Event</h3>
               <p>Focused painting time as children explore colour and brushwork during the celebration.</p>
             </div>
           </article>
-          <article class="event-card event-card-wide">
+          <article class="event-card event-card-wide" data-category="training">
             <img src="assets/childrens-day-event-3.png" alt="Children dining together at a restaurant for Children's Day" loading="lazy" />
             <div class="event-caption">
               <h3>Children's Day Event</h3>
               <p>A shared meal brings smiles, conversation, and community spirit on Children's Day.</p>
             </div>
           </article>
-          <article class="event-card">
+          <article class="event-card" data-category="training">
             <img src="assets/childrens-day-event-4.png" alt="Children and instructor posing together for a Children's Day group photo" loading="lazy" />
             <div class="event-caption">
               <h3>Children's Day Event</h3>
               <p>Students and their art educator capture a happy group moment from the day's festivities.</p>
             </div>
           </article>
-          <article class="event-card event-card-wide">
-            <img src="assets/event-gallery-1.png" alt="Artists and visitors at a gallery exhibition with a folk painting on display" loading="lazy" />
-            <div class="event-caption">
-              <h3>Gallery exhibition</h3>
-              <p>Artists and guests gather around showcased works in a bright gallery space.</p>
-            </div>
-          </article>
-          <article class="event-card event-card-wide">
-            <img src="assets/event-gallery-2.png" alt="Visitors viewing an artwork at an art gallery opening" loading="lazy" />
-            <div class="event-caption">
-              <h3>Art gallery opening</h3>
-              <p>Visitors explore paintings on easels during a live exhibition event.</p>
-            </div>
-          </article>
-          <article class="event-card event-card-tall">
+          
+          <article class="event-card event-card-tall" data-category="training">
             <img src="assets/event-4.png" alt="Children holding framed folk art pieces with their instructor" />
             <div class="event-caption">
               <h3>Young artists showcase</h3>
               <p>Kids proudly display their framed folk art works after class.</p>
             </div>
           </article>
-          <article class="event-card">
+          <article class="event-card" data-category="training">
             <img src="assets/event-5.png" alt="Children and parents attending an art program" />
             <div class="event-caption">
               <h3>Community art program</h3>
               <p>Families and artists come together for learning, awards, and creative growth.</p>
             </div>
           </article>
-          <article class="event-card">
+          <article class="event-card" data-category="training">
             <img src="assets/event-6.png" alt="Children posing with their instructor after an art class" />
             <div class="event-caption">
               <h3>Artist group moment</h3>
               <p>Young learners gather with their mentor after a creative session.</p>
             </div>
           </article>
-          <article class="event-card">
+          <article class="event-card" data-category="workshops">
             <img src="assets/event-1.png" alt="Artists presenting a completed landscape painting in class" />
             <div class="event-caption">
               <h3>Workshop completion</h3>
               <p>Artists celebrate their finished canvas after a guided painting session.</p>
             </div>
           </article>
-          <article class="event-card event-card-wide">
-            <img src="assets/event-3.png" alt="Gallery walkthrough with paintings displayed on easels" />
-            <div class="event-caption">
-              <h3>Art exhibition</h3>
-              <p>Exploring techniques, stories, and visual language in a gallery setting.</p>
-            </div>
-          </article>
-          <article class="event-card event-card-wide">
-            <img src="assets/event-2.png" alt="Art gallery interview during an exhibition event" />
-            <div class="event-caption">
-              <h3>Gallery interaction</h3>
-              <p>Sharing creative journeys and exhibition experiences with visitors.</p>
-            </div>
-          </article>
+          
         </div>
       </div>
     </section>
@@ -208,6 +417,14 @@
           <span class="footer-divider">|</span>
           <span aria-hidden="true">◎</span>
           <a href="https://www.instagram.com/fractalsfolksarts">fractalsfolksarts</a>
+          <span class="footer-divider">|</span>
+          <span class="footer-divider">|</span>
+          <a href="https://www.linkedin.com/company/fractals-folks-arts/"
+          target="_blank"
+          rel="noopener">
+          <i class="fa-brands fa-linkedin" style="color:#fff; margin-right:6px;"></i>
+          FRACTALs-FOLKs &amp; ARTs
+          </a>
           <span class="footer-divider">|</span>
           <span aria-hidden="true">☎</span>
           <a href="tel:+918438804147">+91-8438804147</a>
